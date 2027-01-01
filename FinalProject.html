@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>V-Mart | Online Shopping</title>
+  <link rel="stylesheet" href="FinalProject.css">
+</head>
+<body>
+  <header class="topbar" id="top">
+    <a class="logo" href="#top">V<span>Mart</span><small>.in</small></a>
+    <div class="delivery"><small>Deliver to</small><strong>📍 Ghaziabad 201009</strong></div>
+    <form class="search" action="#products">
+      <label class="sr-only" for="search">Search products</label>
+      <input id="search" type="search" placeholder="Search products (demo)">
+      <button type="submit" aria-label="Search">⌕</button>
+    </form>
+    <a class="account" href="#footer"><small>Hello, Student</small><strong>Account</strong></a>
+    <a class="cart" href="#cart">🛒 Cart</a>
+  </header>
+
+  <nav class="navigation" aria-label="Main navigation">
+    <a href="#top">☰ All</a>
+    <a href="#electronics">Electronics</a>
+    <a href="#fashion">Fashion</a>
+    <a href="#home">Home & Kitchen</a>
+    <a href="#deals">Today's Deals</a>
+    <a href="#footer">Customer Service</a>
+  </nav>
+
+  <main>
+    <section class="hero">
+      <div class="hero-text">
+        <p class="eyebrow">WELCOME TO V-MART</p>
+        <h1>Everything you need.<br><span>All in one place.</span></h1>
+        <p>Discover useful products at great prices. Enjoy a simple and convenient shopping experience.</p>
+        <a class="shop-button" href="#products">Explore products <span>→</span></a>
+      </div>
+      <div class="hero-visual" aria-label="Shopping bags illustration">
+        <div class="circle"></div>
+        <div class="shopping-bag bag-a">V</div>
+        <div class="shopping-bag bag-b">M</div>
+        <div class="hero-sticker">GOOD DEALS<br>GOOD DAYS</div>
+        <span class="star">✦</span>
+      </div>
+    </section>
+
+    <section class="benefits" aria-label="Shopping benefits">
+      <div><span class="benefit-icon">🚚</span><p><strong>Fast delivery</strong><small>To your doorstep</small></p></div>
+      <div><span class="benefit-icon">🔒</span><p><strong>Safe shopping</strong><small>Secure experience</small></p></div>
+      <div><span class="benefit-icon">↩️</span><p><strong>Easy returns</strong><small>Customer friendly</small></p></div>
+      <div><span class="benefit-icon">💬</span><p><strong>Help & support</strong><small>We're here to help</small></p></div>
+    </section>
+
+    <section class="heading" id="deals">
+      <div><p class="eyebrow">HANDPICKED FOR YOU</p><h2>Popular products</h2></div>
+      <span class="deal-label">✨ Great deals every day</span>
+    </section>
+
+    <div class="category-links">
+      <a href="#products">All products</a>
+      <a href="#electronics">💻 Electronics</a>
+      <a href="#fashion">👟 Fashion</a>
+      <a href="#home">🏠 Home & Kitchen</a>
+    </div>
+
+    <section class="product-section" id="products">
+      <div class="category-heading" id="electronics"><h2>Electronics</h2><a href="#top">Back to top ↑</a></div>
+      <div class="product-grid">
+        <article class="product-card"><div class="product-image lavender"><span class="discount">-20%</span>🎧</div><p class="category">ELECTRONICS</p><h3>Wireless Headphones</h3><p class="rating">★★★★★ <small>(124 reviews)</small></p><p class="price">₹1,599 <del>₹1,999</del></p><a class="add-button" href="#cart">Add to cart</a></article>
+        <article class="product-card"><div class="product-image mint"><span class="discount">-25%</span>⌚</div><p class="category">ELECTRONICS</p><h3>Smart Watch</h3><p class="rating">★★★★★ <small>(203 reviews)</small></p><p class="price">₹2,249 <del>₹2,999</del></p><a class="add-button" href="#cart">Add to cart</a></article>
+        <article class="product-card"><div class="product-image butter">🔊</div><p class="category">ELECTRONICS</p><h3>Portable Speaker</h3><p class="rating">★★★★★ <small>(118 reviews)</small></p><p class="price">₹1,299</p><a class="add-button" href="#cart">Add to cart</a></article>
+        <article class="product-card"><div class="product-image blue">📷</div><p class="category">ELECTRONICS</p><h3>Digital Camera</h3><p class="rating">★★★★☆ <small>(76 reviews)</small></p><p class="price">₹4,499</p><a class="add-button" href="#cart">Add to cart</a></article>
+      </div>
+
+      <div class="category-heading" id="fashion"><h2>Fashion</h2><a href="#top">Back to top ↑</a></div>
+      <div class="product-grid">
+        <article class="product-card"><div class="product-image peach"><span class="discount">-15%</span>👟</div><p class="category">FASHION</p><h3>Classic Sneakers</h3><p class="rating">★★★★☆ <small>(86 reviews)</small></p><p class="price">₹1,699 <del>₹1,999</del></p><a class="add-button" href="#cart">Add to cart</a></article>
+        <article class="product-card"><div class="product-image blue">🎒</div><p class="category">FASHION</p><h3>Everyday Backpack</h3><p class="rating">★★★★★ <small>(91 reviews)</small></p><p class="price">₹1,199</p><a class="add-button" href="#cart">Add to cart</a></article>
+        <article class="product-card"><div class="product-image lavender">🕶️</div><p class="category">FASHION</p><h3>Everyday Sunglasses</h3><p class="rating">★★★★☆ <small>(65 reviews)</small></p><p class="price">₹799</p><a class="add-button" href="#cart">Add to cart</a></article>
+        <article class="product-card"><div class="product-image pink">👕</div><p class="category">FASHION</p><h3>Casual T-Shirt</h3><p class="rating">★★★★☆ <small>(52 reviews)</small></p><p class="price">₹599</p><a class="add-button" href="#cart">Add to cart</a></article>
+      </div>
+
+      <div class="category-heading" id="home"><h2>Home & Kitchen</h2><a href="#top">Back to top ↑</a></div>
+      <div class="product-grid">
+        <article class="product-card"><div class="product-image butter"><span class="discount">-10%</span>💡</div><p class="category">HOME & KITCHEN</p><h3>Modern Table Lamp</h3><p class="rating">★★★★☆ <small>(57 reviews)</small></p><p class="price">₹899 <del>₹999</del></p><a class="add-button" href="#cart">Add to cart</a></article>
+        <article class="product-card"><div class="product-image pink">☕</div><p class="category">HOME & KITCHEN</p><h3>Coffee Mug Set</h3><p class="rating">★★★★☆ <small>(42 reviews)</small></p><p class="price">₹499</p><a class="add-button" href="#cart">Add to cart</a></article>
+        <article class="product-card"><div class="product-image mint">🪴</div><p class="category">HOME & KITCHEN</p><h3>Decorative Plant Pot</h3><p class="rating">★★★★★ <small>(38 reviews)</small></p><p class="price">₹349</p><a class="add-button" href="#cart">Add to cart</a></article>
+        <article class="product-card"><div class="product-image peach">🛋️</div><p class="category">HOME & KITCHEN</p><h3>Cushion Cover Set</h3><p class="rating">★★★★☆ <small>(61 reviews)</small></p><p class="price">₹699</p><a class="add-button" href="#cart">Add to cart</a></article>
+      </div>
+    </section>
+
+    <section class="cart-demo" id="cart">
+      <div><p class="eyebrow">YOUR SHOPPING</p><h2>Shopping cart</h2></div>
+      <p>Your selected products will appear here in a full e-commerce application.</p>
+      <p class="cart-message">This HTML and CSS demonstration includes a cart section design. Adding/removing products and payment require JavaScript or a backend.</p>
+      <a class="shop-button" href="#products">Continue shopping</a>
+    </section>
+  </main>
+
+  <footer id="footer">
+    <a class="logo footer-logo" href="#top">V<span>Mart</span><small>.in</small></a>
+    <p>Making everyday shopping simple.</p>
+    <div class="footer-links"><a href="#products">Products</a><a href="#cart">Cart</a><a href="#top">Home</a></div>
+    <div class="student-details">
+    <h3>Project Submitted By</h3>
+    <p><strong>Name:</strong> Vansh Raj</p>
+    <p><strong>Admission Number:</strong> 2026B01010207</p>
+    <p><strong>Class:</strong> CSE-15</p>
+    <p><strong>Serial Number:</strong> 5</p>
+</div>
+    <p class="copyright">© 2027 V-Mart | Student Web Designing Project</p>
+  </footer>
+</body>
+</html>
